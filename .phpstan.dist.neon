@@ -8,3 +8,6 @@ parameters:
     max: 80699
   treatPhpDocTypesAsCertain: false
   tmpDir: .phpstan/tmp
+
+includes:
+  - .phpstan-baseline.neon

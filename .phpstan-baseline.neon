@@ -1,0 +1,7 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method Cs278\\Mktemp\\TempFile\:\:getStream\(\) should return resource but returns resource\|false\.$#'
+			identifier: return.type
+			count: 1
+			path: src/TempFile.php

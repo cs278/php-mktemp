@@ -12,3 +12,6 @@ indent_size = 2
 
 [*.neon]
 indent_size = 2
+
+[/.phpstan-baseline.neon]
+indent_style = tab
